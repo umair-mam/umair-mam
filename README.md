@@ -6,7 +6,6 @@ Full-stack software engineer based in Colombo, Sri Lanka, with 3+ years of exper
 
 - Client web applications in React, Next.js, TypeScript, and NestJS
 - Integrations and payments with Stripe, Firebase, and third-party APIs
-- Currently building an AI agent for a US client's product
 
 ### Stack
 
