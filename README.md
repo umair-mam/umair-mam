@@ -1,6 +1,6 @@
 ## Hi, I'm Umair Akram
 
-Full-stack software engineer based in Colombo, Sri Lanka, with 3+ years of experience delivering software for US, UK, and Sri Lankan clients. I work directly with clients, from requirements through to deployment and support.
+Full-stack software engineer based in Colombo, Sri Lanka, with 3+ years of experience delivering software for US, UK, UAE, and Sri Lankan clients. I work directly with clients, from requirements through to deployment and support.
 
 ### What I work on
 
