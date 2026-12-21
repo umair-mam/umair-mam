@@ -23,4 +23,6 @@ BSc (Hons) Computer Science, University of Westminster (IIT, Colombo)
 
 Most of my client work is in private repositories.
 
-[LinkedIn](https://www.linkedin.com/in/umair-akram2/)
+My work profile is [umair-cad](https://github.com/umair-cad), and you can find me on [LinkedIn](https://www.linkedin.com/in/umair-akram2/).
+
+
